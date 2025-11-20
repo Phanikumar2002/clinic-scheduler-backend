@@ -1,0 +1,12 @@
+Notepad will open → paste this inside:
+
+# Maven build output
+/target/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
